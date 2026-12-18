@@ -9,8 +9,8 @@ venv/
 *.pth
 
 # Personal/sensitive data
-data/selfie.png
-data/user_database.json
+**/selfie.png
+**/user_database.json
 
 # Full dataset (large)
 Svibe_PoC/data/polyvore_disjoint_full/
