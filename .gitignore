@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Model weights (too large for GitHub)
+*.pth
+
+# Personal/sensitive data
+data/selfie.png
+data/user_database.json
+
+# Full dataset (large)
+Svibe_PoC/data/polyvore_disjoint_full/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Flutter / Dart
+svibe_app/.dart_tool/
+svibe_app/build/
+svibe_app/ios/Pods/
+svibe_app/ios/.symlinks/
+svibe_app/android/.gradle/
+svibe_app/android/app/build/
+svibe_app/.flutter-plugins
+svibe_app/.flutter-plugins-dependencies
+*.iml
+
+# Claude
+.claude/

@@ -1,0 +1,13 @@
+torch>=2.0
+torchvision>=0.15
+open-clip-torch>=2.24
+rembg>=2.0
+onnxruntime
+datasets
+huggingface_hub
+Pillow>=10.0
+scikit-learn>=1.3
+numpy>=1.24
+tqdm>=4.66
+python-dotenv
+streamlit>=1.30

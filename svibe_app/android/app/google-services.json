@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "864501196960",
+    "project_id": "svibe-ea166",
+    "storage_bucket": "svibe-ea166.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864501196960:android:84a8c2f93697011e21c1c5",
+        "android_client_info": {
+          "package_name": "com.svibe.svibe_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "864501196960-u63mcdapjmt0mov868n7o0vbecp5t61q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.svibe.svibe_app",
+            "certificate_hash": "16ee37040afe706c34aa46ffa42717e8260d20dd"
+          }
+        },
+        {
+          "client_id": "864501196960-806llhvsp3639dvheii97vrsdpf9vhv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7WKf9TDd_KUBZxPiiDbrW2BjqOLfJuY4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "864501196960-806llhvsp3639dvheii97vrsdpf9vhv7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "864501196960-5b86muk5pobaj8581r086jbsvqqb7voh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.svibe.svibeApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pth
+*.npy
+venv/
+data/polyvore_disjoint/images/
+data/polyvore_disjoint/images_nobg/
+data/polyvore_disjoint/full_dataset/
+data/polyvore_disjoint_full/
+data/user_database.json
+scripts/
